@@ -12,7 +12,7 @@
 
 ## 📌 Sobre o projeto
 
-O **MatchCV** é uma plataforma SaaS desenvolvida para tornar o processo de busca por oportunidades de emprego mais estratégico, inteligente e eficiente.
+O **MatchCV** é uma plataforma SaaS desenvolvida para tornar o processo de busca por oportunidades de emprego mais estratégico, inteligente e eficiente. (matchjobcv.lovable.app)
 
 A proposta é utilizar Inteligência Artificial para analisar o perfil profissional dos candidatos, identificar oportunidades compatíveis e gerar versões personalizadas de currículos, otimizadas para sistemas ATS (*Applicant Tracking Systems*).
 
